@@ -1,0 +1,114 @@
+/* Nest & Key – real estate listings */
+:root{
+  --ink:#14253a;
+  --muted:#5b6b7b;
+  --paper:#f2f5f7;
+  --card:#ffffff;
+  --line:#dbe3e9;
+  --teal:#0e6b63;
+  --teal-dark:#0a524c;
+  --amber:#f2a516;
+  --sale:#0e6b63;
+  --rent:#2b5ea8;
+  --radius:10px;
+  --font-head:"Bricolage Grotesque",system-ui,sans-serif;
+  --font-body:"Source Sans 3",system-ui,-apple-system,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--ink:#e8eef3;--muted:#9fb0bf;--paper:#0f1a26;--card:#17263a;--line:#27384d;--teal:#3cc2b3;--teal-dark:#5fd6c8;--sale:#1d8f84;--rent:#3d74c4}
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.55 var(--font-body)}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--font-head);line-height:1.15;margin:0}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+
+/* Header */
+.site-header{display:flex;justify-content:space-between;align-items:center;padding:1rem clamp(1rem,5vw,4rem);background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.logo{font:800 1.4rem var(--font-head);text-decoration:none;color:var(--teal)}
+.site-header nav{display:flex;gap:1.5rem}
+.site-header nav a{text-decoration:none;font-weight:600}
+.site-header nav a:hover{color:var(--teal)}
+
+/* Hero */
+.hero{padding:clamp(3rem,9vw,7rem) clamp(1rem,5vw,4rem);background:linear-gradient(135deg,#0a3f3b,#14253a);color:#fff}
+.hero h1{font-size:clamp(2.2rem,6vw,4.2rem);font-weight:800;max-width:16ch}
+.hero p{max-width:50ch;margin:1.25rem 0 2rem;font-size:1.2rem;color:#d3e4e2}
+
+/* Buttons */
+.btn{display:inline-block;padding:.55rem 1rem;border:1.5px solid var(--line);border-radius:8px;font-weight:600;font-size:.95rem;text-decoration:none;text-align:center;background:transparent;color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s}
+.btn:hover{border-color:var(--teal);background:rgba(14,107,99,.08)}
+.btn-primary{background:var(--amber);border-color:var(--amber);color:#1b1500}
+.btn-primary:hover{background:#ffb92e;border-color:#ffb92e}
+.btn-lg{padding:.8rem 1.6rem;font-size:1.05rem}
+
+/* Listings */
+.listings{padding:clamp(2.5rem,6vw,4.5rem) clamp(1rem,5vw,4rem)}
+.listings h2,.contact h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:700}
+.listings>input{position:absolute;opacity:0;pointer-events:none}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.25rem 0 2rem}
+.filters label{padding:.45rem 1.1rem;border:1.5px solid var(--line);border-radius:999px;background:var(--card);font-weight:600;cursor:pointer}
+.filters label:hover{border-color:var(--teal)}
+#f-all:checked~.filters [for=f-all],
+#f-house:checked~.filters [for=f-house],
+#f-apartment:checked~.filters [for=f-apartment],
+#f-plot:checked~.filters [for=f-plot]{background:var(--teal);border-color:var(--teal);color:#fff}
+#f-all:focus-visible~.filters [for=f-all],
+#f-house:focus-visible~.filters [for=f-house],
+#f-apartment:focus-visible~.filters [for=f-apartment],
+#f-plot:focus-visible~.filters [for=f-plot]{outline:3px solid var(--amber);outline-offset:2px}
+#f-house:checked~.grid .card:not([data-type=house]),
+#f-apartment:checked~.grid .card:not([data-type=apartment]),
+#f-plot:checked~.grid .card:not([data-type=plot]){display:none}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,21rem),1fr));gap:1.75rem;align-items:start}
+
+/* Card */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.card-media{position:relative;aspect-ratio:4/3;background:linear-gradient(135deg,#9fb8c4,#d6e2e8)}
+.card-media img{width:100%;height:100%;object-fit:cover}
+.tag,.status{position:absolute;top:.75rem;padding:.2rem .65rem;border-radius:6px;font-size:.85rem;font-weight:600}
+.tag{left:.75rem;color:#fff}
+.tag-sale{background:var(--sale)}
+.tag-rent{background:var(--rent)}
+.status{right:.75rem;background:rgba(255,255,255,.92);color:#14253a}
+.card-body{padding:1.25rem;display:flex;flex-direction:column;gap:.6rem}
+.price{margin:0;font:800 1.65rem var(--font-head);color:var(--teal)}
+.card h3{font-size:1.25rem;font-weight:700}
+.loc{margin:0;color:var(--muted)}
+.loc::before{content:"";display:inline-block;width:.6em;height:.6em;margin-right:.45em;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--amber)}
+ul{list-style:none;margin:0;padding:0}
+.specs{display:flex;flex-wrap:wrap;gap:.35rem 1.1rem;padding:.7rem 0;border-block:1px solid var(--line);font-weight:600}
+.facilities{display:flex;flex-wrap:wrap;gap:.4rem}
+.facilities li{padding:.15rem .6rem;border-radius:999px;background:var(--paper);border:1px solid var(--line);font-size:.88rem;color:var(--muted)}
+
+details{border:1px solid var(--line);border-radius:8px;padding:.5rem .8rem}
+summary{cursor:pointer;font-weight:600}
+dl{display:grid;grid-template-columns:auto 1fr;gap:.25rem 1rem;margin:.7rem 0 .3rem;font-size:.95rem}
+dt{color:var(--muted)}
+dd{margin:0;font-weight:600}
+
+.actions{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:.5rem;margin-top:.4rem}
+
+/* Contact */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,5vw,4rem);padding:clamp(2.5rem,6vw,4.5rem) clamp(1rem,5vw,4rem);background:var(--card);border-top:1px solid var(--line)}
+.contact-info p{max-width:40ch;color:var(--muted)}
+.contact-info ul{display:grid;gap:.5rem;margin-top:1.25rem;font-weight:600}
+.contact-info a{text-decoration-color:var(--amber);text-underline-offset:3px}
+.form{display:grid;gap:1rem}
+.form label{display:grid;gap:.3rem;font-weight:600;font-size:.95rem}
+.form input,.form select,.form textarea{font:inherit;padding:.65rem .8rem;border:1.5px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
+.form input:focus,.form select:focus,.form textarea:focus{outline:3px solid var(--amber);outline-offset:1px;border-color:var(--teal)}
+
+/* Footer */
+.site-footer{padding:1.5rem clamp(1rem,5vw,4rem);color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+.site-footer p{margin:0}
+
+@media (max-width:760px){
+  .contact{grid-template-columns:1fr}
+  .actions{grid-template-columns:1fr 1fr}
+  .actions .btn-primary{grid-column:1/-1}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}

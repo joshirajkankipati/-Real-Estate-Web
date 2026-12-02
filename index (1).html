@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nest &amp; Key – Homes, plots and rentals in Andhra Pradesh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="#top">Nest &amp; Key</a>
+    <nav aria-label="Main">
+      <a href="#listings">Listings</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <h1>Find a home you can walk into and call yours.</h1>
+      <p>Verified houses, apartments and plots across Vijayawada, Guntur and Amaravati.</p>
+      <a class="btn btn-primary btn-lg" href="#listings">Browse properties</a>
+    </section>
+
+    <section id="listings" class="listings">
+      <h2>Available properties</h2>
+
+      <input type="radio" name="filter" id="f-all" checked>
+      <input type="radio" name="filter" id="f-house">
+      <input type="radio" name="filter" id="f-apartment">
+      <input type="radio" name="filter" id="f-plot">
+      <div class="filters" role="group" aria-label="Filter by property type">
+        <label for="f-all">All</label>
+        <label for="f-house">Houses</label>
+        <label for="f-apartment">Apartments</label>
+        <label for="f-plot">Plots</label>
+      </div>
+
+      <div class="grid">
+      <article class="card" data-type="house">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=800&q=70" alt="Sunrise Villa" loading="lazy">
+          <span class="tag tag-sale">For sale</span>
+          <span class="status">Ready to move</span>
+        </div>
+        <div class="card-body">
+          <p class="price">₹1.85 Cr</p>
+          <h3>Sunrise Villa</h3>
+          <p class="loc">Benz Circle, Vijayawada</p>
+          <ul class="specs">
+            <li>4 Beds</li><li>4 Baths</li><li>3,200 sq ft</li>
+          </ul>
+          <ul class="facilities" aria-label="Facilities">
+            <li>Gated community</li><li>Private garden</li><li>Covered parking</li>
+          </ul>
+          <details>
+            <summary>Property details</summary>
+            <dl>
+              <dt>Listing ID</dt><dd>VJA-1007</dd>
+              <dt>Type</dt><dd>House</dd>
+              <dt>Status</dt><dd>Ready to move</dd>
+              <dt>Location</dt><dd>Benz Circle, Vijayawada</dd>
+            </dl>
+          </details>
+          <div class="actions">
+            <a class="btn btn-primary" href="tel:+910000000000">Call agent</a>
+            <a class="btn" href="https://wa.me/910000000000?text=I%20am%20interested%20in%20Sunrise%20Villa">WhatsApp</a>
+            <a class="btn" href="mailto:hello@nestandkey.example?subject=Enquiry%3A%20Sunrise%20Villa">Email</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-type="apartment">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=70" alt="Krishna Riverview Apartment" loading="lazy">
+          <span class="tag tag-sale">For sale</span>
+          <span class="status">Under construction</span>
+        </div>
+        <div class="card-body">
+          <p class="price">₹78 Lakh</p>
+          <h3>Krishna Riverview Apartment</h3>
+          <p class="loc">Prakasam Barrage, Vijayawada</p>
+          <ul class="specs">
+            <li>3 Beds</li><li>2 Baths</li><li>1,450 sq ft</li>
+          </ul>
+          <ul class="facilities" aria-label="Facilities">
+            <li>Lift</li><li>Gym</li><li>24/7 security</li>
+          </ul>
+          <details>
+            <summary>Property details</summary>
+            <dl>
+              <dt>Listing ID</dt><dd>VJA-1014</dd>
+              <dt>Type</dt><dd>Apartment</dd>
+              <dt>Status</dt><dd>Under construction</dd>
+              <dt>Location</dt><dd>Prakasam Barrage, Vijayawada</dd>
+            </dl>
+          </details>
+          <div class="actions">
+            <a class="btn btn-primary" href="tel:+910000000000">Call agent</a>
+            <a class="btn" href="https://wa.me/910000000000?text=I%20am%20interested%20in%20Krishna%20Riverview%20Apartment">WhatsApp</a>
+            <a class="btn" href="mailto:hello@nestandkey.example?subject=Enquiry%3A%20Krishna%20Riverview%20Apartment">Email</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-type="house">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=800&q=70" alt="Lakeside Family Home" loading="lazy">
+          <span class="tag tag-sale">For sale</span>
+          <span class="status">Ready to move</span>
+        </div>
+        <div class="card-body">
+          <p class="price">₹1.2 Cr</p>
+          <h3>Lakeside Family Home</h3>
+          <p class="loc">Gunadala, Vijayawada</p>
+          <ul class="specs">
+            <li>3 Beds</li><li>3 Baths</li><li>2,100 sq ft</li>
+          </ul>
+          <ul class="facilities" aria-label="Facilities">
+            <li>Terrace</li><li>Solar power</li><li>Two-car parking</li>
+          </ul>
+          <details>
+            <summary>Property details</summary>
+            <dl>
+              <dt>Listing ID</dt><dd>VJA-1021</dd>
+              <dt>Type</dt><dd>House</dd>
+              <dt>Status</dt><dd>Ready to move</dd>
+              <dt>Location</dt><dd>Gunadala, Vijayawada</dd>
+            </dl>
+          </details>
+          <div class="actions">
+            <a class="btn btn-primary" href="tel:+910000000000">Call agent</a>
+            <a class="btn" href="https://wa.me/910000000000?text=I%20am%20interested%20in%20Lakeside%20Family%20Home">WhatsApp</a>
+            <a class="btn" href="mailto:hello@nestandkey.example?subject=Enquiry%3A%20Lakeside%20Family%20Home">Email</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-type="apartment">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=70" alt="Executive 2BHK" loading="lazy">
+          <span class="tag tag-rent">For rent</span>
+          <span class="status">Available now</span>
+        </div>
+        <div class="card-body">
+          <p class="price">₹24,000 / month</p>
+          <h3>Executive 2BHK</h3>
+          <p class="loc">MG Road, Vijayawada</p>
+          <ul class="specs">
+            <li>2 Beds</li><li>2 Baths</li><li>1,100 sq ft</li>
+          </ul>
+          <ul class="facilities" aria-label="Facilities">
+            <li>Furnished</li><li>Power backup</li><li>Near metro bus stop</li>
+          </ul>
+          <details>
+            <summary>Property details</summary>
+            <dl>
+              <dt>Listing ID</dt><dd>VJA-1028</dd>
+              <dt>Type</dt><dd>Apartment</dd>
+              <dt>Status</dt><dd>Available now</dd>
+              <dt>Location</dt><dd>MG Road, Vijayawada</dd>
+            </dl>
+          </details>
+          <div class="actions">
+            <a class="btn btn-primary" href="tel:+910000000000">Call agent</a>
+            <a class="btn" href="https://wa.me/910000000000?text=I%20am%20interested%20in%20Executive%202BHK">WhatsApp</a>
+            <a class="btn" href="mailto:hello@nestandkey.example?subject=Enquiry%3A%20Executive%202BHK">Email</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-type="plot">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=70" alt="Corner Residential Plot" loading="lazy">
+          <span class="tag tag-sale">For sale</span>
+          <span class="status">Clear title</span>
+        </div>
+        <div class="card-body">
+          <p class="price">₹52 Lakh</p>
+          <h3>Corner Residential Plot</h3>
+          <p class="loc">Amaravati Road, Guntur</p>
+          <ul class="specs">
+            <li>240 sq yd</li><li>East facing</li><li>CRDA approved</li>
+          </ul>
+          <ul class="facilities" aria-label="Facilities">
+            <li>Gated layout</li><li>Underground drainage</li><li>Wide roads</li>
+          </ul>
+          <details>
+            <summary>Property details</summary>
+            <dl>
+              <dt>Listing ID</dt><dd>VJA-1035</dd>
+              <dt>Type</dt><dd>Plot</dd>
+              <dt>Status</dt><dd>Clear title</dd>
+              <dt>Location</dt><dd>Amaravati Road, Guntur</dd>
+            </dl>
+          </details>
+          <div class="actions">
+            <a class="btn btn-primary" href="tel:+910000000000">Call agent</a>
+            <a class="btn" href="https://wa.me/910000000000?text=I%20am%20interested%20in%20Corner%20Residential%20Plot">WhatsApp</a>
+            <a class="btn" href="mailto:hello@nestandkey.example?subject=Enquiry%3A%20Corner%20Residential%20Plot">Email</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-type="house">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a5?auto=format&fit=crop&w=800&q=70" alt="Garden Duplex" loading="lazy">
+          <span class="tag tag-rent">For rent</span>
+          <span class="status">Available now</span>
+        </div>
+        <div class="card-body">
+          <p class="price">₹38,000 / month</p>
+          <h3>Garden Duplex</h3>
+          <p class="loc">Labbipet, Vijayawada</p>
+          <ul class="specs">
+            <li>3 Beds</li><li>3 Baths</li><li>2,400 sq ft</li>
+          </ul>
+          <ul class="facilities" aria-label="Facilities">
+            <li>Garden</li><li>Modular kitchen</li><li>Pet friendly</li>
+          </ul>
+          <details>
+            <summary>Property details</summary>
+            <dl>
+              <dt>Listing ID</dt><dd>VJA-1042</dd>
+              <dt>Type</dt><dd>House</dd>
+              <dt>Status</dt><dd>Available now</dd>
+              <dt>Location</dt><dd>Labbipet, Vijayawada</dd>
+            </dl>
+          </details>
+          <div class="actions">
+            <a class="btn btn-primary" href="tel:+910000000000">Call agent</a>
+            <a class="btn" href="https://wa.me/910000000000?text=I%20am%20interested%20in%20Garden%20Duplex">WhatsApp</a>
+            <a class="btn" href="mailto:hello@nestandkey.example?subject=Enquiry%3A%20Garden%20Duplex">Email</a>
+          </div>
+        </div>
+      </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="contact-info">
+        <h2>Talk to an agent</h2>
+        <p>Tell us what you are looking for. We reply within one working day.</p>
+        <ul>
+          <li><a href="tel:+910000000000">+91 00000 00000</a></li>
+          <li><a href="mailto:hello@nestandkey.example">hello@nestandkey.example</a></li>
+          <li>Open Mon–Sat, 9:30 am to 6:30 pm</li>
+        </ul>
+      </div>
+      <form class="form" action="#" method="post">
+        <label>Name <input type="text" name="name" autocomplete="name" required></label>
+        <label>Phone <input type="tel" name="phone" autocomplete="tel" required></label>
+        <label>Property of interest
+          <select name="property">
+            <option>Any property</option>
+            <option>Sunrise Villa</option>
+            <option>Krishna Riverview Apartment</option>
+            <option>Lakeside Family Home</option>
+            <option>Executive 2BHK</option>
+            <option>Corner Residential Plot</option>
+            <option>Garden Duplex</option>
+          </select>
+        </label>
+        <label>Message <textarea name="message" rows="3"></textarea></label>
+        <button class="btn btn-primary btn-lg" type="submit">Send enquiry</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Nest &amp; Key Realty. Prices and availability are subject to change.</p>
+  </footer>
+
+</body>
+</html>
